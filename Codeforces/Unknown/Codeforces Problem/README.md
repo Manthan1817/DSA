@@ -6,4 +6,4 @@
 | **Difficulty** | Unknown |
 | **Language** | cpp |
 | **Solved On** | December 29, 2026 |
-| **Link** | [View Problem](https://codeforces.com/contest/2301/my) |
+| **Link** | [View Problem](https://codeforces.com/submissions/manthan6396/page/2) |
