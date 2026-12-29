@@ -8,3 +8,6 @@ All solved problems organized by pattern/category.
 - [Maximum Subarray](./LeetCode/Medium/Maximum%20Subarray) - *Medium*
 - [Majority Element](./LeetCode/Easy/Majority%20Element) - *Easy*
 - [Subarray Sum Equals K](./LeetCode/Medium/Subarray%20Sum%20Equals%20K) - *Medium*
+
+## Uncategorized
+- [Codeforces Problem](./Codeforces/Unknown/Codeforces%20Problem) - *Unknown*
