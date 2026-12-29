@@ -14,3 +14,6 @@ All solved problems organized by pattern/category.
 
 ## Dynamic Programming
 - [Codeforces Problem](./Codeforces/Unknown/Codeforces%20Problem) - *Unknown*
+
+## Bit Manipulation
+- [Codeforces Problem](./Codeforces/Unknown/Codeforces%20Problem) - *Unknown*
