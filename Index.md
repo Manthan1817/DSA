@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Arrays & Hashing
+- [Next Permutation](./LeetCode/Medium/Next%20Permutation) - *Medium*
 - [Rearrange Array Elements by Sign](./LeetCode/Medium/Rearrange%20Array%20Elements%20by%20Sign) - *Medium*
 - [Maximum Subarray](./LeetCode/Medium/Maximum%20Subarray) - *Medium*
 - [Majority Element](./LeetCode/Easy/Majority%20Element) - *Easy*
